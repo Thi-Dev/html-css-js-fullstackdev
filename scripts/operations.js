@@ -16,7 +16,7 @@ const isTrainer = true;
 console.log(typeof isTrainer, isTrainer);
 
 // Tableaux
-let numbers = [19,79,78,89];
+let numbers = [19, 79 , 78 ,89];
 console.log(numbers);
 console.log(typeof numbers, numbers);
 console.log(numbers.length);
