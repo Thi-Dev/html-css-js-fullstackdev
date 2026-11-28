@@ -4,20 +4,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <title>Operations</title>
 </head>
 
 <body>
 
-    <h1>Les opérations</h1>
-    <div>
-        <input type="number" id="firstNumber">
-        <input type="number" id="secondNumber">
-        <button type="button" id="calculer" onClick="calculer()">calculer</button>
-    </div>
-    <p id="result"> the result is : </p>
+    <div class="container bg-warning w-50 p-4">
 
-    <p>Decouvrer toute les operations possibles</p>
+        <form class="bg-warning" onsubmit="calculer(event)">
+            <legend>Make an operation</legend>
+            <div class="mb-3">
+                <label for="firstNumber" class="form-label">first number</label>
+                <input type="number" class="form-control rounded-pill" id="firstNumber">
+            </div>
+            <div class="mb-3">
+                <label for="secondNumber" class="form-label">second number</label>
+                <input type="number" class="form-control rounded-pill" id="secondNumber">
+            </div>
+            <div class="mb-3">
+                <label for="operation" class="form-label">Operation</label>
+                <select class="form-select rounded-pill" aria-label="Default select example" id="operation">
+                    <option selected>select your operation</option>
+                    <option value="1">Addition (+) </option>
+                    <option value="2">Substraction (-) </option>
+                    <option value="3">Multiplication (*) </option>
+                    <option value="4">Division (/) </option>
+                    <option value="5">Modulo (%) </option>
+                </select>
+
+            </div>
+            <div class="d-grid gap-2">
+                <button type="submit" class="btn btn-primary rounded-pill">Calculate</button>
+
+            </div>
+            <div class="mb-3 pt-4">
+
+                <p id="result">
+                    <strong>The result is</strong>
+                </p>
+
+            </div>
+        </form>
+    </div>
+
+
+
+
 
 
 
