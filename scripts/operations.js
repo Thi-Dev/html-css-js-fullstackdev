@@ -1,14 +1,15 @@
-// lire le contenu de la balise h1
-const contentOfH1tags = document.getElementsByTagName("h1");
+function calculer() {
+  console.log("effectuer un calcul");
+  const FirstNumberInput = document.getElementById("firstNumber");
+  const valueOfFirstNumberInput = FirstNumberInput.value;
+  console.log(valueOfFirstNumberInput);
 
-// afficher le contenu des balises h1
-console.log(contentOfH1tags);
+  const secondNumberInput = document.getElementById("secondNumber");
+  const valueOfSecondNumberInput = secondNumberInput.value;
+  console.log(valueOfSecondNumberInput);
 
-// contenu de la premiere balise h1
-const firstH1 = contentOfH1tags[0];
-console.log(firstH1.innerHTML);
+  const result = 1 * valueOfFirstNumberInput + 1 * valueOfSecondNumberInput;
+  console.log(result);
 
-// libelé du document
-const button = document.getElementById("calculer");
-const buttonLabel = button.innerText;
-console.log(buttonLabel);
+  document.getElementById("result").innerHTML = result;
+}
