@@ -15,18 +15,35 @@ function calculer(event) {
 
   let result = 0;
 
-  if (selectedOperation == 1) {
+  if (Number(selectedOperation) === 1) {
     result = 1 * valueOfFirstNumberInput + 1 * valueOfSecondNumberInput;
-  } else if (selectedOperation == 2) {
+  } else if (Number(selectedOperation) == 2) {
     result = Number(valueOfFirstNumberInput) - Number(valueOfSecondNumberInput);
-  } else if (selectedOperation == 3) {
+  } else if (Number(selectedOperation) === 3) {
     result = Number(valueOfFirstNumberInput) * Number(valueOfSecondNumberInput);
-  } else if (selectedOperation == 4) {
+  } else if (Number(selectedOperation) === 4) {
     result = Number(valueOfFirstNumberInput) / Number(valueOfSecondNumberInput);
   } else {
     result = Number(valueOfFirstNumberInput) % Number(valueOfSecondNumberInput);
   }
-  console.log(result);
+  console.log("result" + result);
 
-  document.getElementById("result").innerHTML = result;
+  const name = document.getElementById("name");
+  const valueOfnameInput = name.value;
+  console.log(`Name : ${valueOfnameInput} ${result}`);
+
+  //initial
+  const firstNameAndLastName = valueOfnameInput.split(" ");
+  const initiales = `${firstNameAndLastName[0][0]}${firstNameAndLastName[0][1]}`;
+
+  // Concaténation
+
+  let nameAndResult = valueOfnameInput + " " + result;
+  nameAndResult = `${initiales.toUpperCase()} ${result}`;
+
+  // longueur d'une chaine
+  const lenght = nameAndResult.length;
+  console.log(lenght);
+
+  document.getElementById("result").innerHTML = nameAndResult;
 }
