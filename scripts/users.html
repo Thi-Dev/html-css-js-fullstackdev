@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <title>Liste des utilisateurs</title>
+</head>
+
+<body onload="fetchUsers()">
+    <div class="container mt-3">
+        <header class="page-header d-flex justify-content-between align-items-start">
+
+            <div class="liste-des-utilisateurs m-2">Liste des utilisateurs (Tableaux)</div>
+            <div class="btn-group" role="group" aria-label="Basic outlined example">
+                <button type="button" id="btn-table" class="btn btn-outline-primary">Tableau</button>
+                <button type="button" id="btn-grid" class="btn btn-outline-primary">Grille</button>
+            </div>
+
+
+
+        </header>
+
+
+        <table id="users-table" class="table table-striped table-hover">
+
+            <thead>
+                <tr>
+                    <th>Nom</th>
+                    <th>Télephone</th>
+                    <th>Email</th>
+                </tr>
+            </thead>
+            <tbody id="users-body">
+
+            </tbody>
+        </table>
+
+        <div id="users-grid" class="row g-3 hidden">
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h5>Leanne Graham</h5>
+                    <p>Phone : 1-770-736-8031</p>
+                    <p>Email : Sincere@april.biz</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+
+    <script type="text/javascript" src="./users.js"></script>
+</body>
+
+</html>
